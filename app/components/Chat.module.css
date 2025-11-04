@@ -1,0 +1,104 @@
+/* app/components/Chat.module.css (No Avatars) */
+
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  max-width: 90vw;
+  height: 80vh;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.chatHeader {
+  padding: 20px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.messagesContainer {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+}
+
+/* This is now the main container for a single message bubble + timestamp */
+.messageRow {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  max-width: 80%;
+  align-self: flex-start; /* Default alignment to the left */
+}
+
+.messageBubble {
+  background-color: #e4e6eb;
+  color: #050505;
+  padding: 12px 18px;
+  border-radius: 20px;
+  word-wrap: break-word;
+  line-height: 1.4;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  color: #65676b;
+  margin-top: 5px;
+  padding: 0 8px;
+}
+
+/* Styles for messages sent by the current user */
+.myMessageRow {
+  align-self: flex-end; /* Aligns the entire row to the right */
+  align-items: flex-end; /* Aligns timestamp to the right */
+}
+
+.myMessageRow .messageBubble {
+  background-color: #007bff;
+  color: white;
+}
+
+.form {
+  display: flex;
+  padding: 16px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #ffffff;
+}
+
+.input {
+  flex-grow: 1;
+  padding: 14px 20px;
+  border: none;
+  background-color: #f0f2f5;
+  border-radius: 24px;
+  margin-right: 12px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.button {
+  padding: 0 24px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
